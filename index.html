@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAVE Works — Brand Book</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,200;0,300;0,400;0,500;0,700;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* ── PALETTE OFFICIELLE MAVE WORKS ── */
+    --mave-black:    #0a0a0a;
+    --mave-dark:     #111111;
+    --mave-surface:  #1a1a1a;
+    --mave-surface2: #222222;
+    --mave-border:   rgba(255,255,255,0.07);
+    --mave-orange:   #e85d20;
+    --mave-orange2:  #ff7a3d;
+    --mave-orange3:  #c44a10;
+    --mave-orange-p: rgba(232,93,32,0.12);
+    --mave-white:    #f5f3ef;
+    --mave-white2:   #e8e5df;
+    --mave-gray:     #888580;
+    --mave-gray2:    #555250;
+
+    /* ── TYPO ── */
+    --font: 'DM Sans', sans-serif;
+    --mono: 'DM Mono', monospace;
+  }
+
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--mave-black);
+    color: var(--mave-white);
+    font-family: var(--font);
+    font-weight: 300;
+    line-height: 1.6;
+  }
+
+  /* ── LAYOUT ── */
+  .page { max-width: 1100px; margin: 0 auto; padding: 80px 40px; }
+
+  /* ── HEADER BRAND ── */
+  .brand-header {
+    border-bottom: 1px solid var(--mave-border);
+    padding-bottom: 80px;
+    margin-bottom: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .brand-logo-big {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  /* LOGO SVG inline */
+  .logo-mark {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 8px;
+  }
+
+  .logo-icon {
+    width: 52px; height: 52px;
+    background: var(--mave-orange);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  /* M stylisé en icône */
+  .logo-icon::before {
+    content: '';
+    position: absolute;
+    width: 28px; height: 20px;
+    border: 3px solid #fff;
+    border-bottom: none;
+    border-radius: 3px 3px 0 0;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 55% 100%, 50% 60%, 45% 100%, 0 100%);
+  }
+
+  .logo-wordmark {
+    font-family: var(--font);
+    font-weight: 700;
+    font-size: 36px;
+    letter-spacing: -0.02em;
+    color: var(--mave-white);
+  }
+  .logo-wordmark span { color: var(--mave-orange); }
+
+  .logo-tagline {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--mave-gray);
+  }
+
+  .brand-meta {
+    text-align: right;
+  }
+  .brand-meta-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--mave-gray);
+    margin-bottom: 4px;
+  }
+  .brand-meta-val {
+    font-size: 13px;
+    color: var(--mave-white2);
+  }
+
+  /* ── SECTIONS ── */
+  .section { margin-bottom: 80px; }
+
+  .section-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--mave-orange);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-label::before {
+    content:'';
+    display:block;
+    width:16px; height:1px;
+    background: var(--mave-orange);
+  }
+
+  .section-title {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 40px;
+    color: var(--mave-white);
+  }
+
+  /* ── COULEURS ── */
+  .colors-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 3px;
+  }
+
+  .color-swatch {
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .swatch-color {
+    height: 120px;
+    position: relative;
+  }
+
+  /* Pattern pour les couleurs sombres */
+  .swatch-color.has-pattern::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient(
+      45deg,
+      rgba(255,255,255,0.03) 0px,
+      rgba(255,255,255,0.03) 1px,
+      transparent 1px,
+      transparent 8px
+    );
+  }
+
+  .swatch-info {
+    background: var(--mave-surface);
+    padding: 14px 16px;
+  }
+  .swatch-name {
+    font-weight: 500;
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: var(--mave-white);
+  }
+  .swatch-hex {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--mave-gray);
+    letter-spacing: 0.05em;
+  }
+  .swatch-role {
+    font-size: 10px;
+    color: var(--mave-gray);
+    margin-top: 4px;
+    letter-spacing: 0.05em;
+  }
+
+  /* ── TYPOGRAPHIE ── */
+  .typo-section {
+    background: var(--mave-surface);
+    border-radius: 16px;
+    padding: 48px;
+    margin-bottom: 24px;
+  }
+
+  .typo-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--mave-orange);
+    margin-bottom: 20px;
+  }
+
+  .typo-display {
+    font-size: 72px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    color: var(--mave-white);
+    margin-bottom: 8px;
+  }
+
+  .typo-specimen {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 32px;
+    padding-top: 32px;
+    border-top: 1px solid var(--mave-border);
+  }
+
+  .typo-row { }
+  .tr-size {
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    color: var(--mave-gray);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .tr-sample { color: var(--mave-white); }
+  .tr-h1 { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+  .tr-h2 { font-size: 28px; font-weight: 700; letter-spacing: -0.01em; }
+  .tr-h3 { font-size: 20px; font-weight: 500; }
+  .tr-body { font-size: 15px; font-weight: 300; line-height: 1.7; color: var(--mave-white2); }
+  .tr-small { font-size: 12px; font-weight: 400; color: var(--mave-gray); letter-spacing: 0.04em; }
+  .tr-mono { font-family: var(--mono); font-size: 13px; color: var(--mave-orange); }
+  .tr-tag {
+    display: inline-flex;
+    align-items: center;
+    background: var(--mave-orange-p);
+    border: 1px solid rgba(232,93,32,0.25);
+    color: var(--mave-orange2);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 100px;
+    font-weight: 500;
+  }
+
+  /* ── LOGO VARIATIONS ── */
+  .logo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+  }
+
+  .logo-var {
+    padding: 48px 40px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    min-height: 180px;
+  }
+
+  .lv-dark { background: var(--mave-dark); }
+  .lv-orange { background: var(--mave-orange); }
+  .lv-white { background: var(--mave-white); }
+
+  /* Logo full */
+  .logo-full {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .li { /* logo icon */
+    width: 40px; height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .li-light { background: var(--mave-orange); color: #fff; }
+  .li-white { background: #fff; color: var(--mave-orange); }
+  .li-dark  { background: var(--mave-dark); color: var(--mave-orange); }
+
+  .lw { /* logo wordmark */
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: -0.02em;
+  }
+  .lw-light { color: var(--mave-white); }
+  .lw-light span { color: var(--mave-orange); }
+  .lw-orange { color: #fff; }
+  .lw-orange span { color: rgba(255,255,255,0.6); }
+  .lw-dark { color: var(--mave-dark); }
+  .lw-dark span { color: var(--mave-orange); }
+
+  .logo-var-label {
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  .lv-dark .logo-var-label { color: var(--mave-gray); }
+  .lv-orange .logo-var-label { color: rgba(255,255,255,0.5); }
+  .lv-white .logo-var-label { color: rgba(10,10,10,0.35); }
+
+  /* ── COMPOSANTS UI ── */
+  .ui-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px;
+  }
+
+  .ui-block {
+    background: var(--mave-surface);
+    border-radius: 12px;
+    padding: 40px;
+  }
+
+  .ui-block-title {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--mave-gray);
+    margin-bottom: 28px;
+  }
+
+  /* Boutons */
+  .btns { display: flex; flex-direction: column; gap: 12px; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-family: var(--font);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    cursor: default;
+    border: none;
+    width: 100%;
+  }
+
+  .btn-primary {
+    background: var(--mave-orange);
+    color: #fff;
+  }
+  .btn-secondary {
+    background: var(--mave-surface2);
+    color: var(--mave-white);
+    border: 1px solid var(--mave-border);
+  }
+  .btn-outline {
+    background: transparent;
+    color: var(--mave-orange);
+    border: 1px solid var(--mave-orange);
+  }
+  .btn-ghost {
+    background: transparent;
+    color: var(--mave-gray);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .btn-sm {
+    padding: 9px 20px;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: 4px;
+  }
+
+  /* Badges */
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+  .badge {
+    padding: 5px 14px;
+    border-radius: 100px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+  }
+  .badge-orange { background: var(--mave-orange-p); color: var(--mave-orange2); border: 1px solid rgba(232,93,32,0.2); }
+  .badge-white  { background: rgba(255,255,255,0.07); color: var(--mave-white2); border: 1px solid var(--mave-border); }
+  .badge-dark   { background: var(--mave-surface2); color: var(--mave-gray); border: 1px solid var(--mave-border); }
+  .badge-solid  { background: var(--mave-orange); color: #fff; }
+
+  /* Cards */
+  .card-demo {
+    background: var(--mave-surface2);
+    border-radius: 10px;
+    padding: 24px;
+    border: 1px solid var(--mave-border);
+    margin-bottom: 12px;
+    position: relative;
+    overflow: hidden;
+  }
+  .card-demo::before {
+    content:'';
+    position:absolute;
+    top:0; left:0; right:0;
+    height:2px;
+    background: var(--mave-orange);
+  }
+  .card-demo-tag {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    color: var(--mave-orange);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .card-demo-title {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: var(--mave-white);
+  }
+  .card-demo-desc {
+    font-size: 12px;
+    color: var(--mave-gray);
+    line-height: 1.6;
+  }
+
+  /* Input */
+  .input-demo {
+    width: 100%;
+    background: var(--mave-surface2);
+    border: 1px solid var(--mave-border);
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-family: var(--font);
+    font-size: 14px;
+    color: var(--mave-white2);
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .input-demo.focus {
+    border-color: var(--mave-orange);
+    box-shadow: 0 0 0 3px rgba(232,93,32,0.12);
+  }
+  .input-placeholder { color: var(--mave-gray); font-weight: 300; font-size: 13px; }
+  .input-cursor { color: var(--mave-orange); animation: blink 1s step-end infinite; }
+  @keyframes blink { 50% { opacity:0; } }
+
+  /* ── ICÔNE LOGO RÈGLES ── */
+  .rules-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .rule-block {
+    background: var(--mave-surface);
+    border-radius: 12px;
+    padding: 32px;
+  }
+
+  .rule-title {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .rule-ok { color: #4ade80; }
+  .rule-ko { color: #f87171; }
+  .rule-ok::before { content:'✓'; }
+  .rule-ko::before { content:'✗'; }
+
+  .rule-desc {
+    font-size: 12px;
+    color: var(--mave-gray);
+    line-height: 1.7;
+  }
+
+  /* ── ICÔNE DU LOGO ── */
+  .icon-showcase {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .icon-var {
+    aspect-ratio: 1;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: -0.04em;
+    position: relative;
+  }
+
+  /* Les différentes tailles */
+  .iv-64  { font-size: 22px; border-radius: 14px; }
+  .iv-48  { font-size: 17px; border-radius: 11px; width: 48px; height: 48px; }
+  .iv-32  { font-size: 12px; border-radius: 8px; width: 32px; height: 32px; }
+  .iv-24  { font-size: 9px; border-radius: 6px; width: 24px; height: 24px; }
+
+  .iv-orange { background: var(--mave-orange); color: #fff; }
+  .iv-dark   { background: var(--mave-surface2); color: var(--mave-orange); border: 1px solid var(--mave-border); }
+  .iv-white  { background: var(--mave-white); color: var(--mave-orange); }
+
+  /* ── ESPACEMENTS ── */
+  .spacing-demo {
+    display: flex;
+    align-items: flex-end;
+    gap: 24px;
+    padding: 32px;
+    background: var(--mave-surface);
+    border-radius: 12px;
+  }
+  .sp-block { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .sp-rect  { background: var(--mave-orange); border-radius: 3px; width: 100%; }
+  .sp-label { font-family: var(--mono); font-size: 10px; color: var(--mave-gray); text-align: center; }
+
+  /* ── FOOTER BRAND ── */
+  .brand-footer {
+    margin-top: 80px;
+    padding-top: 40px;
+    border-top: 1px solid var(--mave-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .bf-logo {
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: -0.01em;
+    color: var(--mave-white);
+  }
+  .bf-logo span { color: var(--mave-orange); }
+
+  .bf-info {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    color: var(--mave-gray);
+    text-align: right;
+  }
+
+  /* ── DIVIDERS ── */
+  .divider {
+    height: 1px;
+    background: var(--mave-border);
+    margin: 0 0 80px;
+  }
+
+  /* ── PRINT SAFE ── */
+  .tag-section {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--mave-orange-p);
+    border: 1px solid rgba(232,93,32,0.15);
+    color: var(--mave-orange);
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ── HEADER ── -->
+  <div class="brand-header">
+    <div class="brand-logo-big">
+      <div class="logo-mark">
+        <div class="logo-icon"></div>
+        <div>
+          <div class="logo-wordmark">MAVE<span>.</span>works</div>
+          <div class="logo-tagline">Brand Guidelines — v1.0</div>
+        </div>
+      </div>
+    </div>
+    <div class="brand-meta">
+      <div class="brand-meta-label">Document</div>
+      <div class="brand-meta-val">Charte graphique officielle</div>
+      <div class="brand-meta-label" style="margin-top:12px">Version</div>
+      <div class="brand-meta-val">1.0 — 2025</div>
+    </div>
+  </div>
+
+  <!-- ── COULEURS ── -->
+  <div class="section">
+    <div class="tag-section">01 — Couleurs</div>
+    <h2 class="section-title">Palette officielle</h2>
+
+    <div class="colors-grid">
+      <!-- Principal -->
+      <div class="color-swatch">
+        <div class="swatch-color has-pattern" style="background:#0a0a0a; border:1px solid rgba(255,255,255,0.05)"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">MAVE Black</div>
+          <div class="swatch-hex">#0A0A0A</div>
+          <div class="swatch-role">Fond principal</div>
+        </div>
+      </div>
+
+      <div class="color-swatch">
+        <div class="swatch-color has-pattern" style="background:#1a1a1a"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">MAVE Surface</div>
+          <div class="swatch-hex">#1A1A1A</div>
+          <div class="swatch-role">Cartes & surfaces</div>
+        </div>
+      </div>
+
+      <div class="color-swatch">
+        <div class="swatch-color" style="background:#e85d20"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">MAVE Orange</div>
+          <div class="swatch-hex">#E85D20</div>
+          <div class="swatch-role">Accent principal ★</div>
+        </div>
+      </div>
+
+      <div class="color-swatch">
+        <div class="swatch-color" style="background:#f5f3ef"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">MAVE White</div>
+          <div class="swatch-hex">#F5F3EF</div>
+          <div class="swatch-role">Texte principal</div>
+        </div>
+      </div>
+
+      <div class="color-swatch">
+        <div class="swatch-color" style="background:#888580"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">MAVE Gray</div>
+          <div class="swatch-hex">#888580</div>
+          <div class="swatch-role">Texte secondaire</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nuances orange -->
+    <div style="margin-top:3px">
+      <div class="colors-grid">
+        <div class="color-swatch">
+          <div class="swatch-color" style="background:#ff7a3d"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Orange — Clair</div>
+            <div class="swatch-hex">#FF7A3D</div>
+            <div class="swatch-role">Hover, liens</div>
+          </div>
+        </div>
+        <div class="color-swatch">
+          <div class="swatch-color" style="background:#e85d20"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Orange — Base</div>
+            <div class="swatch-hex">#E85D20</div>
+            <div class="swatch-role">CTA, accents</div>
+          </div>
+        </div>
+        <div class="color-swatch">
+          <div class="swatch-color" style="background:#c44a10"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Orange — Foncé</div>
+            <div class="swatch-hex">#C44A10</div>
+            <div class="swatch-role">Pressed, ombres</div>
+          </div>
+        </div>
+        <div class="color-swatch">
+          <div class="swatch-color" style="background:rgba(232,93,32,0.12); border:1px solid rgba(232,93,32,0.15)"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Orange — Pale</div>
+            <div class="swatch-hex">E85D20 · 12%</div>
+            <div class="swatch-role">Badges, fonds</div>
+          </div>
+        </div>
+        <div class="color-swatch">
+          <div class="swatch-color" style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.05)"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Border</div>
+            <div class="swatch-hex">FFF · 7%</div>
+            <div class="swatch-role">Séparateurs, bordures</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ── TYPOGRAPHIE ── -->
+  <div class="section">
+    <div class="tag-section">02 — Typographie</div>
+    <h2 class="section-title">DM Sans — Police principale</h2>
+
+    <div class="typo-section">
+      <div class="typo-label">Display — DM Sans 700 · −0.03em</div>
+      <div class="typo-display">MAVE Works.</div>
+
+      <div class="typo-specimen">
+        <div>
+          <div class="tr-size">H1 — 40px · 700 · −0.02em</div>
+          <div class="tr-sample tr-h1">Sites web<br>sur mesure.</div>
+        </div>
+        <div>
+          <div class="tr-size">H2 — 28px · 700 · −0.01em</div>
+          <div class="tr-sample tr-h2">Design premium,<br>code propre.</div>
+        </div>
+        <div>
+          <div class="tr-size">H3 — 20px · 500</div>
+          <div class="tr-sample tr-h3">Livraison en 5 jours garantie</div>
+        </div>
+        <div>
+          <div class="tr-size">Body — 15px · 300 · 1.7</div>
+          <div class="tr-sample tr-body">Chaque site est codé à la main, en HTML/CSS pur. Pas de template, pas de constructeur — un rendu unique et optimisé pour vos clients.</div>
+        </div>
+        <div>
+          <div class="tr-size">Small — 12px · 400 · +0.04em</div>
+          <div class="tr-sample tr-small">HTML · CSS · JavaScript · Responsive · SEO-ready</div>
+        </div>
+        <div>
+          <div class="tr-size">Mono — DM Mono · 13px</div>
+          <div class="tr-sample tr-mono">// Site vitrine · v1.0.0</div>
+          <br>
+          <div class="tr-size" style="margin-top:16px">Tag / Badge</div>
+          <div class="tr-tag">Sur mesure</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ── LOGO ── -->
+  <div class="section">
+    <div class="tag-section">03 — Logo</div>
+    <h2 class="section-title">Variations & usages</h2>
+
+    <!-- Icônes -->
+    <div style="margin-bottom:32px">
+      <div class="ui-block-title" style="font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mave-gray);margin-bottom:20px">Icône — Toutes tailles</div>
+      <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+        <div class="icon-var iv-orange" style="width:80px;height:80px;border-radius:18px;font-size:32px">M</div>
+        <div class="icon-var iv-orange" style="width:64px;height:64px;border-radius:14px;font-size:26px">M</div>
+        <div class="icon-var iv-orange iv-48">M</div>
+        <div class="icon-var iv-orange iv-32">M</div>
+        <div class="icon-var iv-orange iv-24">M</div>
+        <div style="width:1px;height:48px;background:var(--mave-border);margin:0 8px"></div>
+        <div class="icon-var iv-dark" style="width:64px;height:64px;border-radius:14px;font-size:26px">M</div>
+        <div class="icon-var iv-dark iv-48">M</div>
+        <div class="icon-var iv-dark iv-32">M</div>
+        <div style="width:1px;height:48px;background:var(--mave-border);margin:0 8px"></div>
+        <div class="icon-var iv-white" style="width:64px;height:64px;border-radius:14px;font-size:26px">M</div>
+        <div class="icon-var iv-white iv-48">M</div>
+      </div>
+    </div>
+
+    <!-- Logo complet variations -->
+    <div class="logo-grid">
+      <div class="logo-var lv-dark">
+        <div class="logo-full">
+          <div class="li li-light">M</div>
+          <div class="lw lw-light">MAVE<span>.</span>works</div>
+        </div>
+        <div class="logo-var-label">Version principale — fond sombre</div>
+      </div>
+
+      <div class="logo-var lv-orange">
+        <div class="logo-full">
+          <div class="li li-white">M</div>
+          <div class="lw lw-orange">MAVE<span>.</span>works</div>
+        </div>
+        <div class="logo-var-label">Version inversée — fond orange</div>
+      </div>
+
+      <div class="logo-var lv-white">
+        <div class="logo-full">
+          <div class="li" style="background:var(--mave-orange);color:#fff">M</div>
+          <div class="lw lw-dark">MAVE<span>.</span>works</div>
+        </div>
+        <div class="logo-var-label">Version claire — fond blanc</div>
+      </div>
+    </div>
+
+    <!-- Règles -->
+    <div class="rules-grid" style="margin-top:20px">
+      <div class="rule-block">
+        <div class="rule-title rule-ok">À faire</div>
+        <div class="rule-desc">
+          ✓ Utiliser sur fond noir, orange ou blanc uniquement<br>
+          ✓ Respecter les proportions du logo<br>
+          ✓ Laisser un espace vide autour du logo = hauteur du M<br>
+          ✓ Utiliser uniquement les couleurs officielles<br>
+          ✓ Version monochrome blanc sur fond très foncé
+        </div>
+      </div>
+      <div class="rule-block">
+        <div class="rule-title rule-ko">À ne pas faire</div>
+        <div class="rule-desc">
+          ✗ Déformer ou étirer le logo<br>
+          ✗ Changer les couleurs pour une autre teinte<br>
+          ✗ Ajouter des effets (ombre, flou, contour)<br>
+          ✗ Placer le logo sur un fond qui manque de contraste<br>
+          ✗ Utiliser une autre police pour écrire "MAVE Works"
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ── COMPOSANTS ── -->
+  <div class="section">
+    <div class="tag-section">04 — Composants</div>
+    <h2 class="section-title">UI Kit de base</h2>
+
+    <div class="ui-grid">
+      <!-- Boutons -->
+      <div class="ui-block">
+        <div class="ui-block-title">Boutons</div>
+        <div class="btns">
+          <div class="btn btn-primary">Prendre rendez-vous →</div>
+          <div class="btn btn-secondary">Voir le portfolio</div>
+          <div class="btn btn-outline">En savoir plus</div>
+          <div class="btn btn-ghost">Retour</div>
+          <div style="display:flex;gap:8px">
+            <div class="btn btn-primary btn-sm" style="flex:1;letter-spacing:.08em">Commander</div>
+            <div class="btn btn-outline btn-sm" style="flex:1;letter-spacing:.08em">Contacter</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Badges + Cards -->
+      <div class="ui-block">
+        <div class="ui-block-title">Badges</div>
+        <div class="badges" style="margin-bottom:28px">
+          <div class="badge badge-orange">Sur mesure</div>
+          <div class="badge badge-solid">Nouveau</div>
+          <div class="badge badge-white">HTML/CSS</div>
+          <div class="badge badge-dark">Responsive</div>
+          <div class="badge badge-orange">5 jours</div>
+          <div class="badge badge-white">Portfolio</div>
+        </div>
+        <div class="ui-block-title">Carte service</div>
+        <div class="card-demo">
+          <div class="card-demo-tag">Site vitrine · 1 page</div>
+          <div class="card-demo-title">Design sur mesure, code propre</div>
+          <div class="card-demo-desc">Codé en HTML/CSS pur, livré en 5 jours avec fichiers sources.</div>
+        </div>
+      </div>
+
+      <!-- Inputs -->
+      <div class="ui-block">
+        <div class="ui-block-title">Formulaire</div>
+        <div class="input-demo">
+          <span class="input-placeholder">Votre nom</span>
+        </div>
+        <div class="input-demo focus">
+          <span style="font-size:14px;color:var(--mave-white2)">contact@entreprise.fr</span>
+          <span class="input-cursor">|</span>
+        </div>
+        <div class="input-demo" style="height:80px;align-items:flex-start;padding-top:14px">
+          <span class="input-placeholder">Décrivez votre projet...</span>
+        </div>
+        <div class="btn btn-primary" style="margin-top:8px">Envoyer →</div>
+      </div>
+
+      <!-- Espacement -->
+      <div class="ui-block">
+        <div class="ui-block-title">Espacements</div>
+        <div class="spacing-demo">
+          <div class="sp-block">
+            <div class="sp-rect" style="height:4px;width:40px"></div>
+            <div class="sp-label">4px<br>XS</div>
+          </div>
+          <div class="sp-block">
+            <div class="sp-rect" style="height:8px;width:40px"></div>
+            <div class="sp-label">8px<br>S</div>
+          </div>
+          <div class="sp-block">
+            <div class="sp-rect" style="height:16px;width:40px"></div>
+            <div class="sp-label">16px<br>M</div>
+          </div>
+          <div class="sp-block">
+            <div class="sp-rect" style="height:24px;width:40px"></div>
+            <div class="sp-label">24px<br>L</div>
+          </div>
+          <div class="sp-block">
+            <div class="sp-rect" style="height:40px;width:40px"></div>
+            <div class="sp-label">40px<br>XL</div>
+          </div>
+          <div class="sp-block">
+            <div class="sp-rect" style="height:64px;width:40px"></div>
+            <div class="sp-label">64px<br>2XL</div>
+          </div>
+          <div class="sp-block">
+            <div class="sp-rect" style="height:80px;width:40px"></div>
+            <div class="sp-label">80px<br>3XL</div>
+          </div>
+        </div>
+
+        <!-- Border radius -->
+        <div style="margin-top:24px">
+          <div class="ui-block-title" style="margin-bottom:16px">Border radius</div>
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+            <div style="width:40px;height:40px;background:var(--mave-orange);border-radius:4px"></div>
+            <div style="width:40px;height:40px;background:var(--mave-orange);border-radius:8px"></div>
+            <div style="width:40px;height:40px;background:var(--mave-orange);border-radius:12px"></div>
+            <div style="width:40px;height:40px;background:var(--mave-orange);border-radius:16px"></div>
+            <div style="width:40px;height:40px;background:var(--mave-orange);border-radius:100px"></div>
+          </div>
+          <div style="display:flex;gap:12px;margin-top:8px;flex-wrap:wrap">
+            <div class="sp-label" style="width:40px;text-align:center">4px</div>
+            <div class="sp-label" style="width:40px;text-align:center">8px</div>
+            <div class="sp-label" style="width:40px;text-align:center">12px</div>
+            <div class="sp-label" style="width:40px;text-align:center">16px</div>
+            <div class="sp-label" style="width:40px;text-align:center">∞</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ── USAGE ── -->
+  <div class="section">
+    <div class="tag-section">05 — Tone of voice</div>
+    <h2 class="section-title">Comment parler en tant que MAVE Works</h2>
+
+    <div class="ui-grid">
+      <div class="ui-block">
+        <div class="ui-block-title">Notre ton ✓</div>
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div>
+            <div style="font-size:13px;font-weight:500;color:var(--mave-white);margin-bottom:4px">Direct & concret</div>
+            <div style="font-size:12px;color:var(--mave-gray);line-height:1.6">"Je livre votre site en 5 jours, fichiers sources inclus." — pas de vague promesse</div>
+          </div>
+          <div>
+            <div style="font-size:13px;font-weight:500;color:var(--mave-white);margin-bottom:4px">Confiant sans arrogance</div>
+            <div style="font-size:12px;color:var(--mave-gray);line-height:1.6">"Mon portfolio parle pour moi." — pas "je suis le meilleur"</div>
+          </div>
+          <div>
+            <div style="font-size:13px;font-weight:500;color:var(--mave-white);margin-bottom:4px">Rassurant</div>
+            <div style="font-size:12px;color:var(--mave-gray);line-height:1.6">"2 allers-retours inclus — vous validez avant que je livre." — client au centre</div>
+          </div>
+          <div>
+            <div style="font-size:13px;font-weight:500;color:var(--mave-white);margin-bottom:4px">Pro mais accessible</div>
+            <div style="font-size:12px;color:var(--mave-gray);line-height:1.6">Pas de jargon technique inutile — parler comme à un client, pas à un développeur</div>
+          </div>
+        </div>
+      </div>
+      <div class="ui-block">
+        <div class="ui-block-title">À éviter ✗</div>
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div>
+            <div style="font-size:13px;font-weight:500;color:var(--mave-white);margin-bottom:4px">Les superlatifs vides</div>
+            <div style="font-size:12px;color:var(--mave-gray);line-height:1.6">"Le meilleur développeur", "qualité exceptionnelle" — ça ne dit rien de concret</div>
+          </div>
+          <div>
+            <div style="font-size:13px;font-weight:500;color:var(--mave-white);margin-bottom:4px">Le jargon tech</div>
+            <div style="font-size:12px;color:var(--mave-gray);line-height:1.6">"Optimisé Core Web Vitals", "SEO on-page" — traduire en bénéfice client</div>
+          </div>
+          <div>
+            <div style="font-size:13px;font-weight:500;color:var(--mave-white);margin-bottom:4px">Les formules génériques</div>
+            <div style="font-size:12px;color:var(--mave-gray);line-height:1.6">"N'hésitez pas à me contacter" — être spécifique sur l'action à faire</div>
+          </div>
+          <div>
+            <div style="font-size:13px;font-weight:500;color:var(--mave-white);margin-bottom:4px">L'humilité excessive</div>
+            <div style="font-size:12px;color:var(--mave-gray);line-height:1.6">"Je suis étudiant mais..." — ne jamais minimiser. Présenter les faits.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <div class="brand-footer">
+    <div>
+      <div class="bf-logo">MAVE<span>.</span>works</div>
+      <div style="font-size:11px;color:var(--mave-gray);margin-top:4px">Brand Guidelines — Usage interne & externe</div>
+    </div>
+    <div class="bf-info">
+      Version 1.0 — 2025<br>
+      Confidentiel — MAVE Works
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
